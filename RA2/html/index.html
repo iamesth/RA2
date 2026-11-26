@@ -1,0 +1,374 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panadería Pam SysteM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO CON VIDEO -->
+    <header class="header">
+
+        <video
+            class="header__video"
+            autoplay
+            loop
+            playsinline
+            controls
+            preload="metadata"
+            poster="imagenes/panaderia-poster.jpg">
+
+            <source
+                src="https://videos.pexels.com/video-files/11800988/11800988-hd_1920_1080_25fps.mp4"
+                type="video/mp4">
+
+            Tu navegador no admite videos HTML5.
+        </video>
+
+        <div class="header__overlay"></div>
+
+        <div class="header__contenido">
+
+            <!-- LOGOTIPO SVG -->
+            <svg class="logo-svg"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 100 100"
+                role="img"
+                aria-label="Logotipo Pam SysteM">
+
+                <circle cx="50" cy="50" r="45"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="4"/>
+
+                <path d="M22 57 Q18 32 40 27 Q50 10 65 29 Q85 38 78 58 Z"
+                    fill="#C9A987"
+                    stroke="currentColor"
+                    stroke-width="3"/>
+
+                <path d="M35 35 Q42 44 37 52 M50 28 Q57 39 52 50 M65 36 Q71 44 66 53"
+                    fill="none"
+                    stroke="#6B4F3A"
+                    stroke-width="3"
+                    stroke-linecap="round"/>
+
+                <path d="M25 65 Q50 80 75 65"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="4"
+                    stroke-linecap="round"/>
+            </svg>
+
+            <h1>Pam SysteM</h1>
+
+            <p>El sabor y la frescura de cada mañana</p>
+
+        </div>
+
+    </header>
+
+
+    <!-- NAVEGACIÓN -->
+    <nav class="nav" aria-label="Navegación principal">
+
+        <a href="#inicio" class="nav__link">Inicio</a>
+
+        <div class="nav__item">
+            <a href="#contenido" class="nav__link">
+                Información ▾
+            </a>
+        </div>
+
+        <a href="#conclusion" class="nav__link">Conclusión</a>
+
+    </nav>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="main">
+
+        <section id="inicio">
+
+            <h2>Bienvenidos a Pam SysteM</h2>
+
+            <p>
+                En nuestra panadería trabajamos cada día para ofrecer
+                productos frescos y buenos. Nos dedicamos a la
+                elaboración y distribución de panes, pasteles y galletas
+                para nuestros clientes y diferentes negocios.
+            </p>
+
+        </section>
+
+
+        <section id="contenido">
+
+            <h2>Conócenos</h2>
+
+            <article>
+
+                <h3>Sobre nosotros</h3>
+
+                <p>
+                    Somos una panadería dedicada a preparar y distribuir
+                    productos donde nos esforzamos para ofrecer un
+                    buen servicio y productos de calidad.
+                </p>
+
+                <h3>Nuestros productos</h3>
+
+                <ol>
+                    <li>Panes</li>
+                    <li>Pasteles</li>
+                    <li>Galletas</li>
+                </ol>
+
+                <h3>Cómo comprar</h3>
+
+                <ol>
+                    <li>Selecciona los productos que deseas.</li>
+                    <li>Realiza tu pedido.</li>
+                    <li>Confirma tu compra.</li>
+                    <li>Recibe tu pedido.</li>
+                </ol>
+
+            </article>
+
+        </section>
+
+
+        <!-- TABLA -->
+        <section id="tabla">
+
+            <h2>Los Panes</h2>
+
+            <div class="tabla-contenedor">
+
+                <table class="table">
+
+                    <thead>
+                        <tr>
+                            <th>Tabla de productos</th>
+                            <th>Precio</th>
+                            <th>Disponibilidad</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Panes</td>
+                            <td>RD$15</td>
+                            <td rowspan="2">Disponible</td>
+                        </tr>
+
+                        <tr>
+                            <td>Pasteles</td>
+                            <td>RD$50</td>
+                        </tr>
+
+                        <tr>
+                            <td>Galletas</td>
+                            <td>RD$30</td>
+                            <td>No disponible</td>
+                        </tr>
+
+                    </tbody>
+
+                    <tfoot>
+                        <tr>
+                            <td colspan="2">Total de productos</td>
+                            <td>2</td>
+                        </tr>
+                    </tfoot>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- FORMULARIO -->
+        <section id="formulario">
+
+            <h2>Formulario comercial</h2>
+
+            <div class="formulario-intro">
+                <p>Completa los datos para realizar tu pedido.</p>
+            </div>
+
+            <form id="formularioComercial">
+
+                <div class="campo">
+
+                    <label for="username">Usuario:</label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        placeholder="Escribe tu usuario"
+                        pattern="[a-zA-Z0-9]{4,12}"
+                        minlength="4"
+                        maxlength="12"
+                        required>
+
+                    <small class="error-vacio">
+                        Este campo es obligatorio.
+                    </small>
+
+                    <small class="error-formato">
+                        El usuario debe tener entre 4 y 12 letras o números.
+                    </small>
+
+                    <small class="mensaje-correcto">
+                        Usuario correcto.
+                    </small>
+
+                </div>
+
+
+                <div class="campo">
+
+                    <label for="email">Correo electrónico:</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="ejemplo@gmail.com"
+                        pattern="[^@\s]+@[^@\s]+\.com"
+                        required>
+
+                    <small class="error-vacio">
+                        El correo electrónico es obligatorio.
+                    </small>
+
+                    <small class="error-formato">
+                        Introduce un correo válido terminado en .com.
+                    </small>
+
+                    <small class="mensaje-correcto">
+                        Correo correcto.
+                    </small>
+
+                </div>
+
+
+                <div class="campo">
+
+                    <label for="telefono">Teléfono:</label>
+
+                    <input
+                        type="tel"
+                        id="telefono"
+                        name="telefono"
+                        placeholder="809-000-0000"
+                        pattern="(809|829|849)-[0-9]{3}-[0-9]{4}"
+                        maxlength="12"
+                        required>
+
+                    <small class="error-vacio">
+                        El teléfono es obligatorio.
+                    </small>
+
+                    <small class="error-formato">
+                        Utiliza el formato 809-000-0000, 829 o 849.
+                    </small>
+
+                    <small class="mensaje-correcto">
+                        Teléfono correcto.
+                    </small>
+
+                </div>
+
+
+                <div class="campo">
+
+                    <label for="cedula">Cédula:</label>
+
+                    <input
+                        type="text"
+                        id="cedula"
+                        name="cedula"
+                        inputmode="numeric"
+                        placeholder="000-0000000-0"
+                        maxlength="13"
+                        pattern="[0-9]{3}-[0-9]{7}-[0-9]"
+                        required>
+
+                    <small class="error-vacio">
+                        La cédula es obligatoria.
+                    </small>
+
+                    <small class="error-formato">
+                        Utiliza el formato 000-0000000-0.
+                    </small>
+
+                    <small class="mensaje-correcto">
+                        Cédula correcta.
+                    </small>
+
+                </div>
+
+
+                <div class="campo">
+
+                    <label for="fecha">Fecha de entrega:</label>
+
+                    <input
+                        type="date"
+                        id="fecha"
+                        name="fecha"
+                        min="2026-11-26"
+                        required>
+
+                    <small class="error-formato">
+                        No se aceptan fechas anteriores al 26/11/2026.
+                    </small>
+
+                </div>
+
+
+                <div class="campo">
+
+                    <label for="cantidad">Cantidad:</label>
+
+                    <input
+                        type="range"
+                        id="cantidad"
+                        name="cantidad"
+                        min="1"
+                        max="10"
+                        value="1">
+
+                </div>
+
+
+                <button type="submit" class="boton">
+                    Enviar formulario
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer id="conclusion" class="footer">
+
+        <h2>Nos vemos luego</h2>
+
+        <p>Gracias por elegir Pam SysteM</p>
+
+    </footer>
+
+</body>
+</html>
